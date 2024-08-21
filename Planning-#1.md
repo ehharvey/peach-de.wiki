@@ -39,3 +39,5 @@ One anticipated module will be a layout manager that the WM will use to know whe
 
 ## WM
 The WM will be an X11 WM that can interop with the Controller.
+
+![image](https://github.com/user-attachments/assets/989c9cf0-4e38-458a-b70d-0962be54f955)
