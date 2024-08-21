@@ -1,1 +1,0 @@
-Includes planning materials from iterations (requirements, use cases, etc.)
